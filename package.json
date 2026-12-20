@@ -31,5 +31,13 @@
     "cli"
   ],
   "license": "MIT",
-  "private": true
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fabiananwar317-afk/guilty-slop.git"
+  },
+  "homepage": "https://github.com/fabiananwar317-afk/guilty-slop#readme",
+  "bugs": {
+    "url": "https://github.com/fabiananwar317-afk/guilty-slop/issues"
+  }
 }
