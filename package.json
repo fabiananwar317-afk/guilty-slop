@@ -1,0 +1,35 @@
+{
+  "name": "guiltyslop",
+  "version": "1.0.0-alpha.1",
+  "description": "Seven independent Agent Skills for software development and a local installer.",
+  "type": "module",
+  "bin": {
+    "guiltyslop": "cli/index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "cli/index.js",
+    "cli/lib/*.js",
+    "skills/*/SKILL.md",
+    "skills/*/references/*.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "validate": "node --test tests/distribution.test.js"
+  },
+  "keywords": [
+    "agent-skills",
+    "codex",
+    "claude-code",
+    "cursor",
+    "copilot",
+    "verification",
+    "cli"
+  ],
+  "license": "MIT",
+  "private": true
+}

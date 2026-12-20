@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="GuiltySlop">
+  <rect width="64" height="64" fill="#101013"/>
+  <path fill="#f7f4ee" d="M19 10h35v9H23l-4 4v18l4 4h11v9H19l-9-9V19z"/>
+  <path fill="#ef284a" d="M27 28h27v26H43V38H27z"/>
+</svg>
