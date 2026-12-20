@@ -30,8 +30,12 @@ test('help, version, dry run and list leave disk unchanged', t => {
 test('installer branding follows terminal capabilities and confirmation', t => {
   const { execute, cwd } = sandbox(t)
   const entry = pathToFileURL(join(repo, 'cli/index.js')).href
-  const banner = readFileSync(join(repo, 'README.md'), 'utf8').replaceAll('\r\n', '\n')
-    .split('```text\n')[1].split('\n```')[0]
+  const banner = `██████╗ ██╗   ██╗██╗██╗  ████████╗██╗   ██╗   ███████╗██╗      ██████╗ ██████╗
+██╔════╝ ██║   ██║██║██║  ╚══██╔══╝╚██╗ ██╔╝██╗██╔════╝██║     ██╔═══██╗██╔══██╗
+██║  ███╗██║   ██║██║██║     ██║    ╚████╔╝ ╚═╝███████╗██║     ██║   ██║██████╔╝
+██║   ██║██║   ██║██║██║     ██║     ╚██╔╝  ▄█╗╚════██║██║     ██║   ██║██╔═══╝
+╚██████╔╝╚██████╔╝██║███████╗██║      ██║   ▀═╝███████║███████╗╚██████╔╝██║
+ ╚═════╝  ╚═════╝ ╚═╝╚══════╝╚═╝      ╚═╝      ╚══════╝╚══════╝ ╚═════╝ ╚═╝`
   function launch(columns, depth, locale, noColor = false, confirm = false) {
     return execute(['--input-type=module', '--eval', `
       import { Interface } from 'node:readline/promises'
