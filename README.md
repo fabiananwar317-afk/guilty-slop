@@ -250,12 +250,6 @@ Trace the failure to the first broken rule. Put the guard where every caller cro
 
 From a local checkout, run `node cli/index.js --help`, `npm test` for the full suite or `npm run validate` for metadata, references and an offline package smoke test. The installer uses Node.js built-ins.
 
-## Acknowledgements
-
-- Lauren Tan's [All Code Is Slop (Except Mine)](https://www.youtube.com/watch?v=O_zcc6Xl12g) inspired the focus on engineering guardrails.
-- [Anti Slop](https://github.com/miqdadbadjuber/anti-slop) by miqdadbadjuber influenced the focused skill workflows and installation experience.
-- [Caveman](https://github.com/juliusbrussee/caveman) by juliusbrussee influenced the concise communication guidance.
-
 ## License
 
 [MIT](https://github.com/fabiananwar317-afk/guilty-slop/blob/main/LICENSE) © 2026 Fabian.
